@@ -9,9 +9,13 @@ To write a Python program to convert the number **16** into its **binary represe
 3. Print the result.
 
 ## 🧾 Program
-
-Add Code Here
+```python
+a = 16
+print("Binary value of 16 is:", bin(a))
+```
 
 ## Output
+![Output](screenshots/Question-3.png)
 
 ## Result
+Thus, the Python program to convert 16 into binary using built-in functions was executed and the output was verified successfully.
